@@ -1,9 +1,8 @@
-Prerequisites
-1. Docker
-1. 
+# Prerequisites
+1. [Docker](https://www.docker.com/)
+1. [Docker compose](https://docs.docker.com/compose/install/)
 
-
-Deployment
+# Deployment
 
 1. Clone the wiki-resources repository.
 
@@ -11,6 +10,14 @@ Deployment
 1. Move into the argos-deployment directory.
 
     ```cd wiki-resources/argos-deployment```
-1. Run docker compose.
+1. Configure external host and database name.
 
-    ```docker-compose run -e HOST=localhost:3001 -e MYSQL_ROOT_PASSWORD=toor```
+    Therefore change the following files according to your needs:
+    - ```argos-deployment/deployment-config/host.env```
+    - ```argos-deployment/deployment-config/database.env```
+1. Change Argos configuration files, mount static data and default event types. (optional)
+
+    See the [Argos configuration](#Configuration) article for detailed instructions and config possibilities.
+1. Run docker-compose.
+
+    ```docker-compose up```
