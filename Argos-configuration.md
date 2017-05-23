@@ -1,8 +1,8 @@
 ## General
-1. We created 2 example usecases as orientation.
-    1. Transport for London: ```TfL_usecase_deployment``` branch.
-    1. BoschTT IoT: ```Bosch_usecase_deployment``` branch.
-1. Application configuration files are located under ```argos-deployment/config```
+We created 2 example usecases as orientation.
+1. Transport for London: ```TfL_usecase_deployment``` branch.
+1. BoschTT IoT: ```Bosch_usecase_deployment``` branch.
+Application configuration files are located under ```argos-deployment/config```
 
 ## Frontend
 Inside the frontend configuration file (```frontend-config.js```) you can
