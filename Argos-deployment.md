@@ -1,8 +1,8 @@
-# Prerequisites
+## Prerequisites
 1. [Docker](https://www.docker.com/)
 1. [Docker compose](https://docs.docker.com/compose/install/)
 
-# Deployment
+## Deployment
 
 1. Clone the wiki-resources repository.
 
