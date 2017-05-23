@@ -21,3 +21,13 @@ In most of the cases you will not need to change anything inside
 * ```unicorn.properties```
 * ```nginx.conf```
 Everything should be preconfigured for you.
+
+## Static data
+Put your static data inside ```argos-deployment/static_data``` as ```.xml``` files.
+* [Template file schema](https://github.com/bptlab/argos-backend/wiki/Static-Data-File-Schema)
+* [Transport for London example](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/static_data/tfl_small.xml)
+
+## Basic event types
+Put your basic event types inside ```argos-deployment/event_types``` as ```.json``` files.
+* [Template file schema](https://github.com/bptlab/argos-backend/wiki/Default-EventType-File-Schema)
+* [Transport for London example](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/event_types/EstimatedArrivalChangedEventType.json)
