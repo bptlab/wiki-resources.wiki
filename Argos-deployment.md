@@ -17,7 +17,7 @@
     - ```argos-deployment/deployment-config/database.env```
 1. Change Argos configuration files, mount static data and default event types. (optional)
 
-    See the [Argos configuration](#Configuration) article for detailed instructions and config possibilities.
+    See the [Argos configuration](https://github.com/bptlab/wiki-resources/wiki/argos-configuration) article for detailed instructions and config possibilities.
 1. Run docker-compose.
 
     ```docker-compose up```
