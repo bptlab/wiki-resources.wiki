@@ -5,7 +5,7 @@ We created 2 example usecases as orientation.
 Application configuration files are located under ```argos-deployment/config```
 
 ## Frontend
-Inside the frontend configuration file (```frontend-config.js```) you can
+Inside the frontend configuration file ([```frontend-config.js```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/frontend-config.js)) you can
 * change the project title,
 * adjust colors,
 * customize texts and
@@ -17,9 +17,9 @@ Do not:
 
 ## Backend, Unicorn, NGINX
 In most of the cases you will not need to change anything inside
-* ```argos-backend.properties```
-* ```unicorn.properties```
-* ```nginx.conf```
+* [```argos-backend.properties```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/argos-backend.properties)
+* [```unicorn.properties```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/unicorn.properties)
+* [```nginx.conf```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/nginx.conf)
 Everything should be preconfigured for you.
 
 ## Static data
