@@ -15,6 +15,12 @@ Do not:
 * remove lines from the file
 * change the values of ```useBackendMock```, ```backendRESTRoute``` or ```backendWebSocketURL```
 
+### Attribute Config
+Adjust the [```attributeConfig-template.js```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/attributeConfig-template.js) file to choose the attributes that should be displayed on the cards in the grid view. The file must be placed as ```/src/config/attributeConfig/attributeConfig.js```. Write the EntityTypes that you have in your static data (see below) as keys into the config object and specify in their value object the attributes that you want to see in the cards in the grid view.
+
+### Help file
+The [Help File](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/help-template.js) must be placed as ```help.js``` under ```/src/config/```. It might be translated or adjusted, however you should not delete any entries from the file!
+
 ## Backend, Unicorn, NGINX
 In most of the cases you will not need to change anything inside
 * [```argos-backend.properties```](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/argos-backend.properties)
