@@ -21,7 +21,7 @@ Adjust the display attribute config file ([```attribute-config.js```](https://gi
 * [Transport for London Example](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/attribute-config.js)
 
 ### Help file
-The [Help File](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/help-template.js) must be placed as ```help.js``` under ```/src/config/```. It might be translated or adjusted, however you should not delete any entries from the file!
+The [Help File](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/help-config.js). You can add new help files here for other languages adhering to the existing format. Please also include the new help files in the ```docker-compose.yml``` then like the existing ones. 
 
 ## Backend, Unicorn, NGINX
 In most of the cases you will not need to change anything inside
