@@ -17,6 +17,8 @@ Do not:
 
 ### Attribute Config
 Adjust the display attribute config file ([```attribute-config.js```](https://github.com/bptlab/wiki-resources/blob/master/argos-deployment/config/attribute-config.js)) file to choose the attributes that should be displayed on the cards in the grid view. Write the EntityTypes that you have in your static data (see below) as keys into the config object and specify in their value object the attributes that you want to see in the cards in the grid view.
+* [Attribute Config Template](https://github.com/bptlab/argos-frontend/wiki/AttributeConfig-Template)
+* [Transport for London Example](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/attribute-config.js)
 
 ### Help file
 The [Help File](https://github.com/bptlab/wiki-resources/blob/TfL_usecase_deployment/argos-deployment/config/help-template.js) must be placed as ```help.js``` under ```/src/config/```. It might be translated or adjusted, however you should not delete any entries from the file!
